@@ -1,0 +1,29 @@
+
+> kumbh-mela-2027@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+   ▲ Next.js 15.5.15
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.2s
+ ○ Compiling / ...
+ ✓ Compiled / in 12.2s (658 modules)
+ GET / 200 in 4614ms
+ GET / 200 in 1027ms
+ GET / 200 in 315ms
+ GET / 200 in 521ms
+ ○ Compiling /news/[slug] ...
+ ✓ Compiled /news/[slug] in 1109ms (664 modules)
+ GET / 200 in 811ms
+ GET /news/pilgrim-handbook 200 in 3646ms
+ ✓ Compiled in 406ms (254 modules)
+ GET /news/pilgrim-handbook 200 in 1005ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 3.8s (1010 modules)
+ GET /news/pilgrim-handbook 200 in 3533ms
+ GET / 500 in 11248ms
+ GET /news/pilgrim-handbook 200 in 595ms
+ GET / 200 in 1384ms
+ GET / 200 in 528ms

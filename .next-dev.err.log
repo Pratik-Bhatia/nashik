@@ -1,0 +1,67 @@
+ ⨯ Error: Could not find the module "E:\nashik\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2445863160'
+}
+ ⨯ Error: Could not find the module "E:\nashik\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '1799296025'
+}
+ ⨯ Error: Could not find the module "E:\nashik\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '1799296025'
+}
+ ⨯ Error: Could not find the module "E:\nashik\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '1799296025'
+}
+ ⨯ Error: Could not find the module "E:\nashik\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2445863160'
+}
+ ⨯ Error: Could not find the module "E:\nashik\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2445863160'
+}
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  digest: '466923129'
+}
+ ⨯ Error: Could not find the module "E:\nashik\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2445863160'
+}
+[TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  page: '/'
+}
+ ⨯ Failed to generate static paths for /news/[slug]:
+[Error: Cannot find module './vendor-chunks/lucide-react.js'
+Require stack:
+- E:\nashik\.next\server\webpack-runtime.js
+- E:\nashik\.next\server\app\news\[slug]\page.js
+- E:\nashik\node_modules\next\dist\server\require.js
+- E:\nashik\node_modules\next\dist\server\load-components.js
+- E:\nashik\node_modules\next\dist\build\utils.js
+- E:\nashik\node_modules\next\dist\server\dev\static-paths-worker.js
+- E:\nashik\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ Failed to generate static paths for /news/[slug]:
+[Error: Cannot find module './vendor-chunks/lucide-react.js'
+Require stack:
+- E:\nashik\.next\server\webpack-runtime.js
+- E:\nashik\.next\server\app\news\[slug]\page.js
+- E:\nashik\node_modules\next\dist\server\require.js
+- E:\nashik\node_modules\next\dist\server\load-components.js
+- E:\nashik\node_modules\next\dist\build\utils.js
+- E:\nashik\node_modules\next\dist\server\dev\static-paths-worker.js
+- E:\nashik\node_modules\next\dist\compiled\jest-worker\processChild.js] {
+  type: 'Error',
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}

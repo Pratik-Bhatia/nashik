@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Noto+Serif+Devanagari:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-white text-secondary-800 antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'Cinzel', 'Noto Serif Devanagari', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .container-narrow {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Ultra-smooth Glassmorphism */
+  .glass {
+    @apply backdrop-blur-md bg-white/70 border border-white/20;
+  }
+
+  .glass-premium {
+    @apply backdrop-blur-xl bg-white/75 border border-white/20 shadow-[0_8px_32px_0_rgba(15,15,16,0.03)];
+  }
+  
+  .glass-dark {
+    @apply backdrop-blur-xl bg-[#151518]/80 border border-white/5 shadow-[0_8px_32px_0_rgba(0,0,0,0.2)];
+  }
+
+  .status-dot {
+    @apply inline-block w-2.5 h-2.5 rounded-full mr-2 flex-shrink-0;
+  }
+
+  .status-dot--red {
+    @apply bg-red-500 animate-pulse;
+  }
+
+  .status-dot--green {
+    @apply bg-green-500;
+  }
+
+  .status-dot--amber {
+    @apply bg-amber-500 animate-pulse;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Shimmer Loading State */
+  .shimmer {
+    background: linear-gradient(90deg, #F3F4F6 25%, #E5E7EB 50%, #F3F4F6 75%);
+    background-size: 200% 100%;
+    animation: loadingShimmer 1.5s infinite;
+  }
+
+  /* Subtle Custom Scrollbar for Desktop */
+  @media (min-width: 1024px) {
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D5D5D8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #A9AAB2;
+    }
+  }
+}
+
+@keyframes loadingShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

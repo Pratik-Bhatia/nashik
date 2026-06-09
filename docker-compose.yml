@@ -1,0 +1,7 @@
+services:
+  kumbh-mela-2027-static:
+    build: .
+    container_name: kumbh-mela-2027-static
+    ports:
+      - "3006:3006"
+    restart: unless-stopped
