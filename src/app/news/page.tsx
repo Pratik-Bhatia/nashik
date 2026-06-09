@@ -4,6 +4,7 @@ import MainNav from '@/components/header/main-nav';
 import { stories, visitGuides } from '@/lib/editorial-data';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import ImageWithFallback from '@/components/ui/image-with-fallback';
 import { ArrowRight, Clock, Filter, TrendingUp } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -40,8 +41,8 @@ export default function NewsHubPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
           <div className="lg:col-span-8">
             <Link href={`/news/${lead.slug}`} className="group grid grid-cols-1 overflow-hidden rounded-xl border border-gray-100 bg-white shadow-sm hover:shadow-xl transition-shadow">
-              <div className="aspect-[16/9] overflow-hidden bg-gray-100">
-                <img src={lead.image} alt={lead.imageAlt} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
+              <div className="aspect-[16/9] overflow-hidden bg-gray-100 relative">
+                <ImageWithFallback src={lead.image} alt={lead.imageAlt} className="transition-transform duration-700 group-hover:scale-105" wrapperClassName="absolute inset-0" />
               </div>
               <div className="p-5 sm:p-7">
                 <div className="mb-3 flex flex-wrap gap-2">
@@ -63,8 +64,8 @@ export default function NewsHubPage() {
             <div className="mt-6 space-y-5">
               {feed.map((item) => (
                 <Link href={`/news/${item.slug}`} key={item.slug} className="group grid grid-cols-1 sm:grid-cols-[180px_minmax(0,1fr)] gap-5 rounded-xl border border-transparent bg-white p-3 transition-colors hover:border-primary-100 hover:bg-primary-50/20">
-                  <div className="aspect-[16/10] sm:aspect-square flex-shrink-0 overflow-hidden rounded-lg bg-gray-100">
-                    <img src={item.image} alt={item.imageAlt} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <div className="aspect-[16/10] sm:aspect-square flex-shrink-0 overflow-hidden rounded-lg bg-gray-100 relative">
+                    <ImageWithFallback src={item.image} alt={item.imageAlt} className="group-hover:scale-105 transition-transform duration-500" wrapperClassName="absolute inset-0" />
                   </div>
                   <div className="flex flex-col justify-center">
                     <div className="flex items-center gap-3 mb-2">

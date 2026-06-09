@@ -1,6 +1,7 @@
 import { snanDates, stories } from '@/lib/editorial-data';
 import { ArrowRight, BookOpen, Calendar, Sparkles, Waves } from 'lucide-react';
 import Link from 'next/link';
+import ImageWithFallback from '@/components/ui/image-with-fallback';
 
 export default function TrendingSection() {
   return (
@@ -27,8 +28,8 @@ export default function TrendingSection() {
                   href={`/news/${article.slug}`}
                   className="group grid grid-cols-[72px_minmax(0,1fr)] gap-4 rounded-xl border border-gray-100 bg-white p-3 transition-colors hover:border-primary-200 hover:bg-primary-50/20 sm:grid-cols-[120px_minmax(0,1fr)]"
                 >
-                  <div className="aspect-square overflow-hidden rounded-lg bg-gray-100">
-                    <img src={article.image} alt={article.imageAlt} loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <div className="aspect-square overflow-hidden rounded-lg bg-gray-100 relative">
+                    <ImageWithFallback src={article.image} alt={article.imageAlt} className="transition-transform duration-500 group-hover:scale-105" wrapperClassName="absolute inset-0" />
                   </div>
                   <div className="min-w-0">
                     <div className="flex items-center gap-2">

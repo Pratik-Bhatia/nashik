@@ -44,6 +44,12 @@ const config: Config = {
         sans: ['Inter', 'system-ui', 'sans-serif'],
         serif: ['Cinzel', 'Noto Serif Devanagari', 'Georgia', 'serif'], // Rich headings
       },
+      fontSize: {
+        'fluid-hero': 'clamp(2.5rem, 5vw + 1rem, 5rem)',
+        'fluid-h1': 'clamp(2rem, 4vw + 1rem, 3.5rem)',
+        'fluid-h2': 'clamp(1.5rem, 3vw + 1rem, 2.5rem)',
+        'fluid-h3': 'clamp(1.25rem, 2vw + 0.5rem, 1.75rem)',
+      },
       animation: {
         'marquee-slow': 'marquee 45s linear infinite',
         'fade-in-up': 'fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards',

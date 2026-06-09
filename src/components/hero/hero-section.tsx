@@ -1,6 +1,7 @@
 import { liveUpdates, snanDates, stories, visitGuides } from '@/lib/editorial-data';
 import { ArrowRight, CalendarDays, Clock, MapPin, Route, ShieldCheck } from 'lucide-react';
 import Link from 'next/link';
+import ImageWithFallback from '@/components/ui/image-with-fallback';
 
 export default function HeroSection() {
   const lead = stories[0];
@@ -14,9 +15,9 @@ export default function HeroSection() {
             <article className="lg:col-span-8">
               <Link href={`/news/${lead.slug}`} className="group block">
                 <div className="relative overflow-hidden rounded-xl bg-secondary-900 aspect-[4/3] sm:aspect-[16/9]">
-                  <img src={lead.image} alt={lead.imageAlt} className="h-full w-full object-cover opacity-90 transition-transform duration-700 group-hover:scale-105" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-secondary-900 via-secondary-900/40 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-5 sm:p-8">
+                  <ImageWithFallback src={lead.image} alt={lead.imageAlt} className="opacity-90 transition-transform duration-700 group-hover:scale-105" wrapperClassName="absolute inset-0 z-0" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent z-10" />
+                  <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10 z-20 w-full max-w-[90%] md:max-w-[85%]">
                     <div className="mb-3 flex flex-wrap gap-2">
                       <span className="bg-red-600 text-white text-[10px] font-black px-2.5 py-1 uppercase tracking-widest rounded-md">
                         {lead.kicker}
@@ -25,7 +26,7 @@ export default function HeroSection() {
                         {lead.category}
                       </span>
                     </div>
-                    <h1 className="text-3xl sm:text-5xl font-heading font-black text-white leading-tight max-w-3xl">
+                    <h1 className="text-fluid-hero font-heading font-black text-white leading-tight">
                       {lead.title}
                     </h1>
                     <p className="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed text-gray-200">
@@ -89,8 +90,8 @@ export default function HeroSection() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {secondary.map((story) => (
               <Link key={story.slug} href={`/news/${story.slug}`} className="group overflow-hidden rounded-xl border border-gray-100 bg-white transition-shadow hover:shadow-xl">
-                <div className="aspect-[16/10] overflow-hidden bg-gray-100">
-                  <img src={story.image} alt={story.imageAlt} loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                <div className="aspect-[16/10] overflow-hidden bg-gray-100 relative">
+                  <ImageWithFallback src={story.image} alt={story.imageAlt} wrapperClassName="absolute inset-0" className="transition-transform duration-500 group-hover:scale-105" />
                 </div>
                 <div className="p-5">
                   <p className="text-[10px] font-black uppercase tracking-widest text-primary-600">{story.category}</p>

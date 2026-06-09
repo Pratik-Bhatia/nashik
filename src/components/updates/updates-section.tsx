@@ -1,6 +1,7 @@
 import { stories } from '@/lib/editorial-data';
 import { ArrowRight, Clock, TrendingUp } from 'lucide-react';
 import Link from 'next/link';
+import ImageWithFallback from '@/components/ui/image-with-fallback';
 
 export default function UpdatesSection() {
   const editorialPicks = stories.slice(3);
@@ -32,12 +33,12 @@ export default function UpdatesSection() {
               key={card.slug}
               className="group grid grid-cols-1 sm:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)] bg-white rounded-xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300"
             >
-              <div className="aspect-[16/10] sm:aspect-auto relative overflow-hidden bg-gray-100 shrink-0">
-                <img
+              <div className="aspect-[16/10] sm:aspect-[4/3] relative overflow-hidden bg-gray-100 shrink-0">
+                <ImageWithFallback
                   src={card.image}
                   alt={card.imageAlt}
-                  loading="lazy"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="transition-transform duration-500 group-hover:scale-105"
+                  wrapperClassName="absolute inset-0"
                 />
               </div>
               <div className="p-5 sm:p-6 flex flex-col justify-center">

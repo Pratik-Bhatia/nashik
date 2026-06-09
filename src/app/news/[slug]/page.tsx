@@ -4,6 +4,7 @@ import MainNav from '@/components/header/main-nav';
 import { getStory, liveUpdates, stories, visitGuides } from '@/lib/editorial-data';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import ImageWithFallback from '@/components/ui/image-with-fallback';
 import { ArrowRight, CalendarDays, CheckCircle2, Clock, Link as LinkIcon, MapPin, ShieldCheck } from 'lucide-react';
 
 type ArticlePageProps = {
@@ -97,7 +98,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                 </span>
               </div>
 
-              <h1 className="text-3xl sm:text-5xl md:text-6xl font-heading font-black text-secondary-900 leading-[1.04] tracking-tight">
+              <h1 className="text-fluid-hero font-heading font-black text-secondary-900 leading-[1.04] tracking-tight">
                 {story.title}
               </h1>
 
@@ -117,8 +118,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
         <div className="container-narrow py-6 sm:py-10">
           <figure className="mb-8">
-            <div className="aspect-[16/9] w-full bg-gray-100 rounded-xl overflow-hidden">
-              <img src={story.image} alt={story.imageAlt} className="w-full h-full object-cover" />
+            <div className="aspect-[16/9] w-full bg-gray-100 rounded-xl overflow-hidden relative">
+              <ImageWithFallback src={story.image} alt={story.imageAlt} wrapperClassName="absolute inset-0" />
             </div>
             <figcaption className="mt-3 text-sm text-gray-500">{story.caption}</figcaption>
           </figure>
@@ -176,8 +177,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     {related.map((post) => (
                       <Link href={`/news/${post.slug}`} key={post.slug} className="group block">
-                        <div className="aspect-[16/10] rounded-lg overflow-hidden mb-3 bg-gray-100">
-                          <img src={post.image} alt={post.imageAlt} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                        <div className="aspect-[16/10] rounded-lg overflow-hidden mb-3 bg-gray-100 relative">
+                          <ImageWithFallback src={post.image} alt={post.imageAlt} className="group-hover:scale-105 transition-transform duration-300" wrapperClassName="absolute inset-0" />
                         </div>
                         <p className="text-[10px] font-bold uppercase tracking-widest text-primary-600">{post.category}</p>
                         <h3 className="mt-1 text-sm font-heading font-bold text-secondary-900 leading-snug group-hover:text-primary-700">
